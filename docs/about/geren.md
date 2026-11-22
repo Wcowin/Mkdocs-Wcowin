@@ -101,13 +101,13 @@ status: new
 <a href="https://wcowin.work/assets/%E4%B8%AA%E4%BA%BA%E7%AE%80%E5%8E%86.pdf" target="_blank" class="md-button">下载简历</a>
 </center>  -->
 
-## 个人简介
+<!-- ## 个人简介 -->
 
 <!-- <p style="text-align: center; font-size: 25px; margin: 0px;"><strong>𝘿𝙤𝙣'𝙩 𝙘𝙖𝙧𝙚 𝙖𝙗𝙤𝙪𝙩 𝙬𝙤𝙧𝙡𝙙𝙡𝙮 𝙚𝙮𝙚𝙨 𝙩𝙤 𝙥𝙪𝙧𝙨𝙪𝙚 𝙮𝙤𝙪𝙧 𝙤𝙬𝙣 𝙡𝙞𝙜𝙝𝙩</strong></p> -->
 <!-- https://s1.imagehub.cc/images/2024/02/02/79cb7379982d1c7bb0ae7163985609c4.jpeg -->
 
 
-!!! quote "Who am I?"
+<!-- !!! quote "Who am I?"
     <div style="font-size: 1.3em;">
     
     - Hi, I'm [Wcowin](https://github.com/Wcowin){target="_blank"}~
@@ -117,7 +117,7 @@ status: new
     - 读书明志|诗词爱好者|历史研究|喜欢村上春树|擅长羽毛球
     - 清醒知趣，明得失，知进退
 
-    </div>
+    </div> -->
 
 
 ## 人生态度

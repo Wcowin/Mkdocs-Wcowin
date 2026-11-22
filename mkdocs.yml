@@ -130,7 +130,7 @@ nav:
   # - 个人简介: https://wcowin.work/Personal-Profile/#
   # https://personal-story-web-display.lovable.app/
   # - 使用本主题: https://github.com/new?template_name=Mkdocs-Wcowin&template_owner=Wcowin
-  - 加入社群: https://pic3.zhimg.com/80/v2-5ef3dde831c9d0a41fe35fabb0cb8784_1440w.webp
+  - 加入社群: https://picx.zhimg.com/80/v2-ff732fe4d4b59cd111ca0e4a6eb5e1a9_1440w.webp
 
 copyright: Copyright &copy; 2022~2026 Wcowin # 左下角的版权声明
 
@@ -154,7 +154,7 @@ extra:
   generator: true #是否删除页脚显示“使用 MkDocs 材料制造”
   social:
     - icon: fontawesome/brands/weixin
-      link: https://s1.imagehub.cc/images/2024/02/02/bb9ee71b03ee7a3b87caad5cc4bcebff.jpeg
+      link: https://picx.zhimg.com/80/v2-ff732fe4d4b59cd111ca0e4a6eb5e1a9_1440w.webp
       name: Wechat
     - icon: fontawesome/brands/telegram
       link: https://t.me/wecowin
